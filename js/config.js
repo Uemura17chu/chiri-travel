@@ -12,12 +12,15 @@ window.TCONF = {
   "#5c9a3c"
  ],
  "factTitle": "🌏 ほんとうのこと（地理の事実）",
+ "notice": "第1話は読めます。第2話から先は制作中です。",
  "studentsOpen": true,
  "studentEps": [
   1
  ],
  "openTravels": [
-  "chiri"
+  "rekishi",
+  "chiri",
+  "koumin"
  ],
  "ver": "s1",
  "repo": "chiri-travel"
