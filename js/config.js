@@ -32,7 +32,7 @@ window.TCONF = {
   "chiri",
   "koumin"
  ],
- "ver": "s12",
+ "ver": "s13",
  "repo": "chiri-travel"
 };
 window.TEP = {};
